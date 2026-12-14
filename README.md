@@ -8,8 +8,11 @@ An Android-friendly Spaceflight Simulator blueprint for a high-thrust, three-eng
 
 ## Package contents
 
+- `Goblin Engine V1.bp` — standalone SFS blueprint JSON export
 - `Blueprints/Goblin Engine V1/Blueprint.txt` — SFS blueprint data
 - `Blueprints/Goblin Engine V1/preview.svg` — static concept preview
+
+The `.bp` export and `Blueprint.txt` contain the same blueprint data. For Android, use the `Blueprint.txt` path shown below; if starting from the `.bp` file, place it in a folder named `Goblin Engine V1` under `Saving/Blueprints` and rename it `Blueprint.txt`.
 
 ## Android install
 
