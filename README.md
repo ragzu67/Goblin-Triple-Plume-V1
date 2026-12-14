@@ -2,7 +2,7 @@
 
 An Android-friendly Spaceflight Simulator blueprint for a high-thrust, three-engine cluster. Red, purple, and blue accents identify the three requested plume channels.
 
-> **Vanilla SFS limitation:** A blueprint cannot add animated particle effects or recolor engine exhaust. In-game, the three stock Frontier engines use their normal exhaust effect. The colors on the build are static housing accents; the concept preview is illustrative only.
+> **Vanilla SFS limitation:** A blueprint cannot add animated particle effects or recolor engine exhaust. In-game, the three stock Frontier engines use their normal exhaust effect. The colors on the build are static housing accents; the concept preview shows clean, smoke-free colored plumes for visualization only.
 
 ![Goblin Engine V1 concept preview](Blueprints/Goblin%20Engine%20V1/preview.svg)
 

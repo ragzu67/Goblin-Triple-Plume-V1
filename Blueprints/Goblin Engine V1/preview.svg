@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
   <title id="title">Goblin Engine V1 three-engine cluster</title>
-  <desc id="description">A realistic-style concept rendering of a metallic triple engine with red, purple, and blue vacuum plumes.</desc>
+  <desc id="description">A detailed metallic triple engine concept with clean red, purple, and blue vacuum plumes, without smoke.</desc>
   <defs>
     <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
       <stop offset="0" stop-color="#303844"/>
@@ -56,11 +56,25 @@
     <path d="M276 205H684M286 239H674M296 264H664" fill="none" opacity=".55"/>
     <path d="M310 190V250M650 190V250" fill="none" opacity=".35"/>
   </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M344 199V254Q344 268 358 276M480 199V276M616 199V254Q616 268 602 276" stroke="#d7e1e9" stroke-width="5"/>
+    <path d="M344 199V254Q344 268 358 276" stroke="#ff514c" stroke-width="2"/>
+    <path d="M480 199V276" stroke="#c76cff" stroke-width="2"/>
+    <path d="M616 199V254Q616 268 602 276" stroke="#58bfff" stroke-width="2"/>
+    <path d="M292 251L316 282M668 251L644 282M430 252L438 280M530 252L522 280" stroke="#9eabb7" stroke-width="3"/>
+    <path d="M310 196H650M318 247H642" stroke="#eef3f7" stroke-width="1" opacity=".5"/>
+  </g>
+  <g fill="#111922" stroke="#d2dae1" stroke-width="2">
+    <circle cx="344" cy="199" r="7"/><circle cx="480" cy="199" r="7"/><circle cx="616" cy="199" r="7"/>
+    <circle cx="344" cy="273" r="5"/><circle cx="480" cy="273" r="5"/><circle cx="616" cy="273" r="5"/>
+  </g>
   <g>
     <path d="M284 280H408L392 319H301Z" fill="url(#metal)" stroke="#ff514c" stroke-width="5"/>
     <path d="M418 280H542L526 319H434Z" fill="url(#metal)" stroke="#c76cff" stroke-width="5"/>
     <path d="M552 280H676L659 319H568Z" fill="url(#metal)" stroke="#58bfff" stroke-width="5"/>
     <path d="M300 320H392L378 338H313ZM434 320H526L512 338H447ZM568 320H659L646 338H582Z" fill="#141b23" stroke="#71808e" stroke-width="2"/>
+    <path d="M314 294H382M448 294H516M582 294H650" stroke="#eff4f8" stroke-width="2" opacity=".65"/>
+    <path d="M320 310H374M454 310H508M588 310H642" stroke="#141b23" stroke-width="4"/>
   </g>
   <g fill="#f3f6f9">
     <circle cx="286" cy="219" r="4"/><circle cx="674" cy="219" r="4"/>
@@ -72,5 +86,5 @@
     <text x="693" y="375" fill="#79d5ff">BLUE</text>
     <path d="M205 370H280M505 380L505 346M705 370L641 341" fill="none" stroke="#9badbd" stroke-width="1"/>
   </g>
-  <text x="54" y="565" fill="#71879b" font-family="Arial, sans-serif" font-size="11" letter-spacing="1.3">CONCEPT PREVIEW — VANILLA SFS USES STOCK ENGINE EXHAUST COLORS</text>
+  <text x="54" y="565" fill="#71879b" font-family="Arial, sans-serif" font-size="11" letter-spacing="1.3">CLEAN VACUUM PLUMES - NO SMOKE - CONCEPT PREVIEW ONLY</text>
 </svg>
