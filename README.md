@@ -1,0 +1,26 @@
+# Goblin Engine V1
+
+An Android-friendly Spaceflight Simulator blueprint for a high-thrust, three-engine cluster. Red, purple, and blue accents identify the three requested plume channels.
+
+> **Vanilla SFS limitation:** A blueprint cannot add animated particle effects or recolor engine exhaust. In-game, the three stock Frontier engines use their normal exhaust effect. The colors on the build are static housing accents; the concept preview is illustrative only.
+
+![Goblin Engine V1 concept preview](Blueprints/Goblin%20Engine%20V1/preview.svg)
+
+## Package contents
+
+- `Blueprints/Goblin Engine V1/Blueprint.txt` — SFS blueprint data
+- `Blueprints/Goblin Engine V1/preview.svg` — static concept preview
+
+## Android install
+
+1. Download or clone this repository and extract it if needed.
+2. Copy the `Goblin Engine V1` folder into the game's `Saving/Blueprints` directory.
+3. Open Spaceflight Simulator's blueprint list and load **Goblin Engine V1**.
+
+The exact save path varies by SFS release and Android version. On Android 11 and later, use a file manager that can access the game's `Android/data` folder.
+
+## Build
+
+The blueprint uses one wide fuel tank, three stock Frontier engines, and small red/purple/blue fuel-tank accents on the engine mount. Leave the accent pieces in place as visual identifiers; they do not change the exhaust or engine behavior.
+
+If a newer SFS version changes blueprint compatibility, open the blueprint in-game and resave it from the build screen.
