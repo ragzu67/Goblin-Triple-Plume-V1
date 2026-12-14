@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
+  <title id="title">Goblin Engine V1 three-engine cluster</title>
+  <desc id="description">A realistic-style concept rendering of a metallic triple engine with red, purple, and blue vacuum plumes.</desc>
+  <defs>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#303844"/>
+      <stop offset=".18" stop-color="#aeb9c4"/>
+      <stop offset=".38" stop-color="#55616d"/>
+      <stop offset=".62" stop-color="#d4dce4"/>
+      <stop offset=".82" stop-color="#66727e"/>
+      <stop offset="1" stop-color="#252d36"/>
+    </linearGradient>
+    <linearGradient id="redFlame" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#fff5ec" stop-opacity=".95"/>
+      <stop offset=".22" stop-color="#ff514c" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ff1427" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="purpleFlame" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#fff5ff" stop-opacity=".95"/>
+      <stop offset=".22" stop-color="#d36aff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#792aff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="blueFlame" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#effaff" stop-opacity=".95"/>
+      <stop offset=".22" stop-color="#59cfff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#1b6dff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-30%" width="260%" height="180%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <rect width="960" height="600" fill="#07101c"/>
+  <g fill="#18324a" opacity=".55">
+    <circle cx="92" cy="80" r="2"/><circle cx="829" cy="109" r="2"/>
+    <circle cx="182" cy="188" r="1.5"/><circle cx="748" cy="54" r="1.5"/>
+    <circle cx="881" cy="333" r="1.5"/><circle cx="105" cy="406" r="1.5"/>
+  </g>
+  <text x="54" y="58" fill="#eef5fb" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="3">GOBLIN ENGINE V1</text>
+  <text x="56" y="83" fill="#8fa4b8" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">TRIPLE-CHAMBER VACUUM CLUSTER</text>
+
+  <g filter="url(#glow)" opacity=".72">
+    <path d="M296 320 L258 512 Q318 483 348 322Z" fill="url(#redFlame)"/>
+    <path d="M430 320 L420 550 Q480 514 487 320Z" fill="url(#purpleFlame)"/>
+    <path d="M562 320 L612 512 Q650 480 616 320Z" fill="url(#blueFlame)"/>
+  </g>
+  <g>
+    <path d="M300 315 L272 500 Q316 473 343 315Z" fill="url(#redFlame)"/>
+    <path d="M432 315 L429 536 Q476 505 484 315Z" fill="url(#purpleFlame)"/>
+    <path d="M564 315 L604 500 Q643 473 616 315Z" fill="url(#blueFlame)"/>
+  </g>
+
+  <g stroke="#dfe7ee" stroke-width="2">
+    <path d="M270 190H690V252H270Z" fill="url(#metal)"/>
+    <path d="M284 252H676V283H284Z" fill="#394550"/>
+    <path d="M300 283H660V307H300Z" fill="#202a34"/>
+    <path d="M276 205H684M286 239H674M296 264H664" fill="none" opacity=".55"/>
+    <path d="M310 190V250M650 190V250" fill="none" opacity=".35"/>
+  </g>
+  <g>
+    <path d="M284 280H408L392 319H301Z" fill="url(#metal)" stroke="#ff514c" stroke-width="5"/>
+    <path d="M418 280H542L526 319H434Z" fill="url(#metal)" stroke="#c76cff" stroke-width="5"/>
+    <path d="M552 280H676L659 319H568Z" fill="url(#metal)" stroke="#58bfff" stroke-width="5"/>
+    <path d="M300 320H392L378 338H313ZM434 320H526L512 338H447ZM568 320H659L646 338H582Z" fill="#141b23" stroke="#71808e" stroke-width="2"/>
+  </g>
+  <g fill="#f3f6f9">
+    <circle cx="286" cy="219" r="4"/><circle cx="674" cy="219" r="4"/>
+    <circle cx="309" cy="265" r="3"/><circle cx="651" cy="265" r="3"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="12" letter-spacing="1.5">
+    <text x="175" y="375" fill="#ff7770">RED</text>
+    <text x="455" y="386" fill="#dc96ff">PURPLE</text>
+    <text x="693" y="375" fill="#79d5ff">BLUE</text>
+    <path d="M205 370H280M505 380L505 346M705 370L641 341" fill="none" stroke="#9badbd" stroke-width="1"/>
+  </g>
+  <text x="54" y="565" fill="#71879b" font-family="Arial, sans-serif" font-size="11" letter-spacing="1.3">CONCEPT PREVIEW — VANILLA SFS USES STOCK ENGINE EXHAUST COLORS</text>
+</svg>
